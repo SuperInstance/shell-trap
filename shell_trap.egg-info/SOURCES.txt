@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+shell_trap/__init__.py
+shell_trap/trap.py
+shell_trap.egg-info/PKG-INFO
+shell_trap.egg-info/SOURCES.txt
+shell_trap.egg-info/dependency_links.txt
+shell_trap.egg-info/top_level.txt
+tests/test_shell_trap.py
